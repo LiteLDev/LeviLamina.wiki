@@ -1,0 +1,1 @@
+[Plugin template](https://github.com/LiteLDev/LiteLoaderPlugin)
