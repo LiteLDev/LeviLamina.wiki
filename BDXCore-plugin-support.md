@@ -4,4 +4,5 @@
 
 ### 简体中文
 1.复制BDXCORE.dll到BDS根目录下
+
 2.将BDXC的插件放入plugins文件夹
