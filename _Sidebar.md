@@ -1,0 +1,1 @@
+- [Plugin development](https://github.com/LiteLDev/LiteLoaderBDS/wiki/Plugin-development)
