@@ -1,1 +1,2 @@
+- [Forum](https://l.sakuralo.top/)  
 - [Plugin development](https://github.com/LiteLDev/LiteLoaderBDS/wiki/Plugin-development)
