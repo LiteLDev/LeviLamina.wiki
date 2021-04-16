@@ -1,1 +1,1 @@
-Documents has been transferred to https://docs.litetitle.com/  
+Documents have been transferred to https://docs.litetitle.com/  
