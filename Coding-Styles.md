@@ -1,1 +1,0 @@
-Since LiteLoaderBDS 3 is scattered into sub-modules maintained by different developers preferring various coding styles, applying a consistent set of coding style standards seems not a good idea. Therefore, each project can preserve it's own coding style standards.
