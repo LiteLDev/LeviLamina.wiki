@@ -1,3 +1,3 @@
-This wiki is intended solely for general stuff of LiteLoaderBDS 3 development.
+This wiki is intended solely for LeviLamina development.
 
-For user guides of LiteLoaderBDS 3, please visit <https://v3.docs.litebds.com>.
+For user guides of LeviLamina, please visit <https://levilamina.liteldev.com>.
