@@ -12,15 +12,15 @@ In pascal case, e.g. `MyClass`. Names of all types including classes, structs, t
 
 #### Common Variable Names
 
-In snake case, e.g. `my_variable`.
+In camel case, e.g. `myVariable`.
 
 #### Class Data Members
 
-In snake case, e.g. `my_member`.
+In Hungarian, e.g. `mMyMember`.
 
 #### Struct Data Members
 
-In snake case, e.g. `my_member`.
+In Hungarian, e.g. `mMyMember`.
 
 ### Constant Names
 
@@ -32,7 +32,7 @@ In camel case, e.g. `myFunction`.
 
 ### Namespace Names
 
-In snake case, e.g. `my_namespace`.
+In lower case, e.g. `mynamespace`.
 
 ### Enumerator Names
 
