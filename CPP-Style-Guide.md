@@ -1,5 +1,9 @@
 ## Naming
 
+### Directory Names
+
+In snake case, e.g. `my_directory`
+
 ### File Names
 
 In pascal case, e.g. `MyFile`. For single-class files, the filename should be consistent with the class name.
@@ -32,7 +36,7 @@ In camel case, e.g. `myFunction`.
 
 ### Namespace Names
 
-In lower case, e.g. `mynamespace`.
+In lower case, e.g. `my_namespace`.
 
 ### Enumerator Names
 
