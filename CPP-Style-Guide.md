@@ -6,7 +6,7 @@ In snake case, e.g. `my_directory`
 
 ### File Names
 
-In pascal case, e.g. `MyFile`. For single-class files, the filename should be consistent with the class name.
+In pascal case, e.g. `MyFile.cpp`. For single-class files, the filename should be consistent with the class name.
 
 ### Type Names
 
@@ -28,7 +28,7 @@ In Hungarian, e.g. `mMyMember`.
 
 ### Constant Names
 
-In upper snake case, e.g. `MY_CONSTANT`.
+In Pascal case, e.g. `MyConst`.
 
 ### Function Names
 
