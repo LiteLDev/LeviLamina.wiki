@@ -18,13 +18,11 @@ In pascal case, e.g. `MyClass`. Names of all types including classes, structs, t
 
 In camel case, e.g. `myVariable`.
 
-#### Class Data Members
+#### Class and Struct Data Members
 
-In Hungarian, e.g. `mMyMember`.
+For non-public ones, in Hungarian, e.g. `mMyMember`.
 
-#### Struct Data Members
-
-In Hungarian, e.g. `mMyMember`.
+For public ones, in camelCase, e.g. `myMember`.
 
 ### Constant Names
 
